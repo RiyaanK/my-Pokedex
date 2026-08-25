@@ -1,0 +1,165 @@
+/* CSS Variables for Theme System */
+:root {
+  /* Light Theme Colors */
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f0f0f0;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-tertiary: #888888;
+  --border-color: #dddddd;
+  
+  /* Pokémon Brand Colors */
+  --pokemon-red: #dc0a2d;
+  --pokemon-red-dark: #b8072b;
+  --pokemon-blue: #3b4cca;
+  --pokemon-yellow: #ffcb05;
+  
+  /* Header Gradient - Light */
+  --header-gradient: linear-gradient(135deg, #dc0a2d 0%, #b8072b 100%);
+  --header-shadow: 0 8px 32px rgba(220, 10, 45, 0.2);
+  
+  /* Card Styles - Light */
+  --card-bg: #ffffff;
+  --card-border: 1px solid rgba(0, 0, 0, 0.05);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --card-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+  
+  /* Input Styles - Light */
+  --input-bg: #ffffff;
+  --input-border: #dc0a2d;
+  --input-border-focus: #ff1a4d;
+  --input-shadow: 0 4px 20px rgba(220, 10, 45, 0.1);
+  --input-shadow-focus: 0 6px 25px rgba(220, 10, 45, 0.2);
+  
+  /* Button Styles - Light */
+  --button-bg: rgba(255, 255, 255, 0.2);
+  --button-bg-hover: rgba(255, 255, 255, 0.3);
+  --button-text: #ffffff;
+  
+  /* Stat Bar Background - Light */
+  --stat-bar-bg: rgba(0, 0, 0, 0.1);
+  
+  /* Badge Styles - Light */
+  --badge-bg: rgba(0, 0, 0, 0.05);
+  --badge-border: 1px solid rgba(0, 0, 0, 0.05);
+  --badge-text: #333333;
+  
+  /* Type Badge Hover - Light */
+  --type-badge-bg-hover: #ffffff;
+  --type-badge-text-hover: #ffffff;
+  
+  /* Animation */
+  --transition-speed: 0.3s;
+  --transition-smooth: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  
+  /* Pokémon Type Colors */
+  --type-normal: #A8A77A;
+  --type-fire: #EE8130;
+  --type-water: #6390F0;
+  --type-electric: #F7D02C;
+  --type-grass: #7AC74C;
+  --type-ice: #96D9D6;
+  --type-fighting: #C22E28;
+  --type-poison: #A33EA1;
+  --type-ground: #E2BF65;
+  --type-flying: #A98FF3;
+  --type-psychic: #F95587;
+  --type-bug: #A6B91A;
+  --type-rock: #B6A136;
+  --type-ghost: #735797;
+  --type-dragon: #6F35FC;
+  --type-dark: #705746;
+  --type-steel: #B7B7CE;
+  --type-fairy: #D685AD;
+
+  /* Type Gradients */
+  --type-normal-gradient: linear-gradient(135deg, #A8A77A 0%, #8a8a5c 100%);
+  --type-fire-gradient: linear-gradient(135deg, #EE8130 0%, #c96a1a 100%);
+  --type-water-gradient: linear-gradient(135deg, #6390F0 0%, #4a6fc9 100%);
+  --type-electric-gradient: linear-gradient(135deg, #F7D02C 0%, #d4a820 100%);
+  --type-grass-gradient: linear-gradient(135deg, #7AC74C 0%, #5a9a32 100%);
+  --type-ice-gradient: linear-gradient(135deg, #96D9D6 0%, #6bc4c0 100%);
+  --type-fighting-gradient: linear-gradient(135deg, #C22E28 0%, #9e1e1a 100%);
+  --type-poison-gradient: linear-gradient(135deg, #A33EA1 0%, #802e7e 100%);
+  --type-ground-gradient: linear-gradient(135deg, #E2BF65 0%, #c49f3e 100%);
+  --type-flying-gradient: linear-gradient(135deg, #A98FF3 0%, #8266d1 100%);
+  --type-psychic-gradient: linear-gradient(135deg, #F95587 0%, #d6366a 100%);
+  --type-bug-gradient: linear-gradient(135deg, #A6B91A 0%, #7a8a0f 100%);
+  --type-rock-gradient: linear-gradient(135deg, #B6A136 0%, #917f22 100%);
+  --type-ghost-gradient: linear-gradient(135deg, #735797 0%, #543d75 100%);
+  --type-dragon-gradient: linear-gradient(135deg, #6F35FC 0%, #4d1bd9 100%);
+  --type-dark-gradient: linear-gradient(135deg, #705746 0%, #513f30 100%);
+  --type-steel-gradient: linear-gradient(135deg, #B7B7CE 0%, #8f8fa5 100%);
+  --type-fairy-gradient: linear-gradient(135deg, #D685AD 0%, #b05a8a 100%);
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Font Sizes */
+  --font-xs: 11px;
+  --font-sm: 12px;
+  --font-base: 14px;
+  --font-md: 16px;
+  --font-lg: 18px;
+  --font-xl: 20px;
+  --font-2xl: 24px;
+  --font-3xl: 32px;
+}
+
+[data-theme="dark"] {
+  /* Dark Theme Colors */
+  --bg-primary: #0f0f1a;
+  --bg-secondary: #1a1a2e;
+  --bg-tertiary: #16213e;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-tertiary: #888888;
+  --border-color: #4a4a6a;
+  
+  /* Header Gradient - Dark */
+  --header-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  --header-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  
+  /* Card Styles - Dark */
+  --card-bg: #1a1a2e;
+  --card-border: 1px solid rgba(255, 255, 255, 0.1);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --card-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.5);
+  
+  /* Input Styles - Dark */
+  --input-bg: #1a1a2e;
+  --input-border: #3b4cca;
+  --input-border-focus: #5b6cf2;
+  --input-shadow: 0 4px 20px rgba(59, 76, 202, 0.2);
+  --input-shadow-focus: 0 6px 25px rgba(59, 76, 202, 0.4);
+  
+  /* Button Styles - Dark */
+  --button-bg: rgba(255, 255, 255, 0.1);
+  --button-bg-hover: rgba(255, 255, 255, 0.2);
+  --button-text: #ffffff;
+  
+  /* Stat Bar Background - Dark */
+  --stat-bar-bg: rgba(255, 255, 255, 0.1);
+  
+  /* Badge Styles - Dark */
+  --badge-bg: rgba(255, 255, 255, 0.08);
+  --badge-border: 1px solid rgba(255, 255, 255, 0.1);
+  --badge-text: #cccccc;
+  
+  /* Type Badge Hover - Dark */
+  --type-badge-bg-hover: #ffffff;
+  --type-badge-text-hover: #ffffff;
+}

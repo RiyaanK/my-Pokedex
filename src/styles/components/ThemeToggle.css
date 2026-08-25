@@ -1,0 +1,59 @@
+/* Theme Toggle Button */
+.theme-toggle-button {
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  border: none;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  cursor: pointer;
+  font-size: var(--font-base);
+  font-weight: bold;
+  transition: all var(--transition-speed) ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle-button:hover {
+  background-color: var(--button-bg-hover);
+  transform: scale(1.05);
+}
+
+.theme-toggle-button:active {
+  transform: scale(0.98);
+}
+
+/* Theme Icon */
+.theme-icon {
+  font-size: 20px;
+  transition: filter var(--transition-speed) ease;
+}
+
+[data-theme="dark"] .theme-icon {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .theme-toggle-button {
+    padding: 10px 20px;
+    font-size: var(--font-sm);
+  }
+  
+  .theme-icon {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .theme-toggle-button {
+    padding: 8px 16px;
+    font-size: var(--font-sm);
+  }
+  
+  .theme-icon {
+    font-size: 16px;
+  }
+}

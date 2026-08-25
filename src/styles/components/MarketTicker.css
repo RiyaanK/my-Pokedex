@@ -1,0 +1,162 @@
+/* Market Ticker */
+.market-ticker {
+  background: linear-gradient(90deg, var(--pokemon-blue) 0%, var(--pokemon-red) 100%);
+  padding: 12px 20px;
+  position: fixed;
+  top: 70px; /* Below navbar */
+  left: 0;
+  right: 0;
+  z-index: 900;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.ticker-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  animation: tickerSlide 45s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes tickerSlide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-content:hover {
+  animation-play-state: paused;
+}
+
+.ticker-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.ticker-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  backdrop-filter: blur(5px);
+}
+
+.ticker-icon {
+  font-size: 18px;
+}
+
+.ticker-label {
+  font-size: 12px;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ticker-value {
+  font-weight: bold;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.ticker-up {
+  color: #4ade80;
+  text-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
+  animation: flashGreen 0.5s ease;
+}
+
+.ticker-down {
+  color: #f87171;
+  text-shadow: 0 0 10px rgba(248, 113, 113, 0.5);
+  animation: flashRed 0.5s ease;
+}
+
+@keyframes flashGreen {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes flashRed {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+} }
+}
+
+.ticker-divider {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 16px;
+}
+
+.ticker-time {
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .market-ticker {
+    padding: 10px 15px;
+    top: 65px;
+  }
+  
+  .ticker-content {
+    gap: 10px;
+    font-size: 12px;
+  }
+  
+  .ticker-item {
+    font-size: 12px;
+  }
+  
+  .ticker-label {
+    font-size: 10px;
+  }
+  
+  .ticker-value {
+    font-size: 12px;
+  }
+  
+  .ticker-icon {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .market-ticker {
+    padding: 8px 12px;
+    top: 60px;
+  }
+  
+  .ticker-content {
+    gap: 8px;
+    font-size: 11px;
+  }
+  
+  .ticker-item {
+    font-size: 11px;
+  }
+  
+  .ticker-label {
+    font-size: 9px;
+  }
+  
+  .ticker-value {
+    font-size: 11px;
+  }
+  
+  .ticker-icon {
+    font-size: 12px;
+  }
+  
+  .ticker-status {
+    padding: 3px 8px;
+  }
+}
